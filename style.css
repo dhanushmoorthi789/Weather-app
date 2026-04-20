@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #dcf8f9, #88f1fd);
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+
+.card {
+    width: 350px;
+    max-width: 90%; 
+    margin: auto;
+    padding: 20px;
+    backdrop-filter: blur(1px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border: 1px solid rgba(201, 201, 201, 0.5);  
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+
+input {
+    padding: 10px;
+    width: 70%;
+    border-radius: 8px;
+    border: 1px solid #999;
+}
+
+
+input[type="text"]:focus {
+    border-color: #90eef5;
+    outline: none;
+}
+
+
+input[type="text"]::placeholder {
+    color: #999;
+    text-transform: capitalize;
+}
+
+
+button {
+    padding: 10px 15px;
+    background: linear-gradient(45deg, #9bebff, #3dd5ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background: linear-gradient(45deg, #3dd5ff, #9bebff);
+    transform: scale(1.05);
+}
+
+.weather-info {
+    margin-top: 20px;
+}
+
+
+/* =========================
+   📱 MOBILE VIEW (≤ 600px)
+   ========================= */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .card {
+        width: 80%;
+        padding: 15px;
+    }
+
+    input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 50%;
+        border-radius: 25px;
+    }
+}
+
+
+/* ==============================
+    📲 TABLET VIEW (601px–900px)
+   =============================== */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .card {
+        width: 60%;
+    }
+
+    input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 40%;
+        border-radius: 25px;
+    }
+}

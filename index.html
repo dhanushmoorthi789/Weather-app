@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/icon.png" type="image/png">
+    <meta name="description" content="A simple weather dashboard that fetches and displays current weather information for a specified city using the OpenWeatherMap API.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Weather Dashboard</title>
+</head>
+
+<body>
+
+    <h2>🌤️ Weather Dashboard</h2>
+
+    <div class="card">
+        <input type="text" id="city" placeholder="Enter city name" autocomplete="off">
+        <button onclick="getWeather()">Search</button>
+
+        <div id="result" class="weather-info"></div>
+    </div>
+
+</body>
+</html>
